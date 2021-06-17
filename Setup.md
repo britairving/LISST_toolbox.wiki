@@ -41,6 +41,8 @@ There are two critical configuration scripts to set up before attempting to use 
 
 Therefore, the config script will be called _LISST_sn4025_2018_EXPORTS_SR201812_config.m_ and should contain metadata used in file header (SeaBASS), instrument specifications, ctd type, and available background files. 
 
+The project config script is expected to be in the project folder (i.e. cfg.path.base\\[project]\) and is called using the _eval_ matlab function. 
+
 See template for LISST_sn4025_2018_EXPORTS_SR201812
 ```
 function cfg = LISST_sn4025_2018_EXPORTS_SR201812_config(cfg)
@@ -51,6 +53,7 @@ function cfg = LISST_sn4025_2018_EXPORTS_SR201812_config(cfg)
 %   Define metadata used in file header, and basic information that will
 %   determine processing methods. 
 % 
+%   Script location: fullfile(cfg.path.base, 'LISST_sn4025_2018_EXPORTS_SR201812', 'LISST_sn4025_2018_EXPORTS_SR201812_config.m')
 % Output:
 %   cfg | structure containing requred metadata, instrument information, 
 %         cruise information, and processing methods
