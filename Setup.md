@@ -15,6 +15,9 @@ Folder names listed and should be fields in the _cfg.path_ structure, automatica
      dir_inst = Path to project instrument information (Factory_zsc_[S/N].asc, InstrumentData.txt, lisst.ini, Ringarea_[S/N].asc)
      dir_figs = Path to folder where figures will save to
      dir_ctd  = Path to CTD data files, formatting defined by cfg.ctd_type
+     dir_submit_L0 = path to folder where all raw .DAT files that were used to process data are copied for easy archival
+     dir_submit_L1 = path to folder where level1 ascii file is written
+     dir_submit_L2 = path to folder where level2 ascii file is written, as well as where related documents are copied (zscat files utilized during processing, and matlab files)
 ***
 ###       Example of expected folder hierarchy: organize data as follows
         cfg.path.base\
